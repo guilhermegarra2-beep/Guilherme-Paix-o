@@ -1,0 +1,6 @@
+{
+  "name": "Rádio Web Colares",
+  "description": "Uma rádio web moderna com player de áudio integrado, grade de programação semanal, favoritos e um Locutor IA inteligente movido a Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
